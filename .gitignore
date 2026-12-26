@@ -1,0 +1,5 @@
+# Uploaded listing images (P3-05): local, permanent storage — never committed.
+apps/api/var/
+
+# Compiled output of the frontend catalog tests (`npm run test:catalog`).
+.catalog-test-build/
